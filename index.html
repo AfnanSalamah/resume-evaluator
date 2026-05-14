@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Evaluator</title>
+    <link rel="stylesheet" href="styles.css" />
+    
+
+  </head>
+  <body>
+<header>
+   
+    <nav>   <strong>Resume Evaluator</strong>
+            
+        <div style="float: right;">
+                <a href="#">Login</a>  <a href="#">Register</a>
+            </div>
+</nav>
+   
+</header>
+   
+    <main >
+        
+      
+        <section >
+     <h2>FORM</h2>
+    <form id="my-form">
+  
+  
+          <div>
+    <label for="job-description">Job Description:</label><br>
+    <textarea id="job-description" name="job-description" placeholder="Paste the job description here..."></textarea>
+  </div>
+    <div>
+    <label for="custom-prompt">Custom Prompt:</label><br>
+    <textarea id="custom-prompt" name="custom-prompt" r placeholder="Enter your custom instructions..."></textarea>
+  </div>
+
+
+          <label for="resume">Upload Resume (PDF only):</label><br>
+        <input type="file" id="resume"  />
+  <br>
+ <button id=my-button >Submit</button>
+    </section>
+
+ <section class="results-container">
+  <h2>RESULTS</h2>
+  <div class="results-placeholder">
+    
+    <p id="results-text">Results will appear here after you submit.</p>
+  </div>
+</section>
+</form>
+</main>
+<script src="script.js"></script>
+
+  </body>
+</html>
